@@ -89,6 +89,7 @@ Notes specific to each language
 - [[GeoHash]]
 - [[Guards]]
 - [[Machine Code]]
+- [[Object Relational Mapping]]
 - [[Polymorphism]]
 - [[Regular Expressions]]
 - [[Stack and Heap]]

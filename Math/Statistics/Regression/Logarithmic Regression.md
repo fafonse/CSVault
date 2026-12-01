@@ -27,5 +27,6 @@ The inverse logit function takes a value between $(-\infty, \infty)$ and convert
 ## Analyzing Results
 The $p$ value in a logarithmic regression has a range of 0-1, where 1 means that there's a 100% chance of success and 0 means failure. When you have a binary response variable, any value above 0.5 is considered a success. 
 To evaluate model accuracy, we don't have an $R^2$, but instead a pseudo-$R^2$. It's not really the same, but it lets you compare to a linear model if needed. You mostly evalulate accuracy based off the model [[Sensitivity and Specificity]].
+Each variable is given an *odds ratio*, which you can use to determine sort of it's "weight".
 
 However it's important to note that the probability threshold changes based off the application. i.e, with cancer patients you want to minimize the amount of false positives, so you want your threshold to be higher.
