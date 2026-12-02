@@ -40,6 +40,7 @@ How humans "talk" with highly complex computer systems.
 - [[Functional Fixation]]
 - [[Human Factors]]
 - [[Human Model Processor]]
+- [[Icons]]
 - [[Mental Models]]
 - [[Steering Law]]
 
