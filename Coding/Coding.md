@@ -69,6 +69,7 @@ Notes specific to each language
 	- [[Deadlock]]
 	- [[Mutex]]
 	- [[Parallelism]]
+	- [[Signaling Semaphore]]
 	- [[Thread]]
 - **[[Structured File Formats]]**
 	- [[CSV]]
@@ -85,6 +86,7 @@ Notes specific to each language
 		- [[Repository]]
 	- [[Commit]]
 - [[Assert]]
+- [[Atomic Increment]]
 - [[Closure]]
 - [[GeoHash]]
 - [[Guards]]

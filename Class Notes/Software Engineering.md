@@ -1,3 +1,23 @@
+## Test Stuff
+2 pages of info (1 sheet double sided?)
+- Async, threading
+- Concurrency
+	- Critical sections + race conditions
+	- Locks
+		- Deadlock, performance implications
+	- Practical applications
+- Networking
+	- Protocols, ports
+	- Client/server architecture
+- Profiling
+	- Basics of profiling
+	- When, what, how to optimize
+- Developing with AI
+	- What makes a good prompt?
+	- How can token use be reduced?
+- MVC
+- Debugging
+
 ## Code Standards
 - Every method must have an XML comment
 - Every member variable/attribute must have an XML comment

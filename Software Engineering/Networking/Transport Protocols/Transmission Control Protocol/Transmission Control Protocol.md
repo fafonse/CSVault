@@ -5,6 +5,7 @@ aliases:
 An overall secured, highly dressed up protocol. HTTP uses TCP for all of it's safety features, but if you're looking to make your own thing, use [[UDP]].
 
 - *reliable transport* between sending and receiving process
+	- No data lost, plus in the order it was sent
 - flow control: sender wont overwhelm receiver
 - congestion control: throttle sender when network overloaded
 - connection-oriented: [[Handshaking|handshake]] required between client and server process
